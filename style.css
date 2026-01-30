@@ -1,0 +1,147 @@
+/* COLORES  */
+.yellow {
+  background-color: #fff176;
+}
+.blue {
+  background-color: #64b5f6;
+}
+.green {
+  background-color: #81c784;
+}
+.pink {
+  background-color: #f06292;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#btnCreate {
+  background-color: #0d47a1;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#btnCreate:hover {
+  background-color: #4d8ef0;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.container {
+  flex: 1;
+  min-height: 420px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+  transition: background-color 0.3s ease;
+}
+
+.container:hover {
+  background-color: #f9f9f9;
+}
+.container h2 {
+  text-align: center;
+}
+
+/* POST-IT */
+.postit {
+  width: 150px;
+  min-height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  cursor: grab;
+  position: relative;
+}
+
+.postit:active {
+  cursor: grabbing;
+}
+
+/* HEADER */
+.postit-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.postit-header div {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.toggle,
+.delete {
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.toggle:hover,
+.delete:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+/* TITULO POSTIT */
+.postit-title {
+  width: calc(100%);
+  border: none;
+  background-color: transparent;
+  font-weight: bold;
+  font-size: 14px;
+  outline: none;
+}
+
+/* CONTENIDO POSTIT */
+.postit-content {
+  margin-top: 5px;
+  min-height: 80px;
+  padding: 5px;
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+/* DIALOGO DE ELIMINAR*/
+#confirmDelete {
+  display: none;
+}
+
+
+/* MINIMIZADO */
+.postit.minimized {
+  height: 35px;
+  min-height: 35px;
+  padding: 5px;
+  opacity: 0.7;
+}
+.postit.minimized .postit-content {
+  display: none;
+}
